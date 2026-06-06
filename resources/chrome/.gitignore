@@ -1,0 +1,4 @@
+# Ignore everything in chrome-win64 except placeholder files
+/chrome-win64/*
+!/chrome-win64/.gitkeep
+!/chrome-win64/README.md

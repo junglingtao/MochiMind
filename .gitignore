@@ -1,0 +1,17 @@
+*.pyc
+/.venv
+.venvs/
+__pycache__/
+*.egg-info/
+*.egg
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzz
+poetry.lock
+.pytest_cache/
+botpy.log
+node_modules/

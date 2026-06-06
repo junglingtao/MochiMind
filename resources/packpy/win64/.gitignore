@@ -1,0 +1,7 @@
+# Ignore everything in python-build-standalone except placeholder files
+/python-build-standalone/*
+!/python-build-standalone/.gitkeep
+!/python-build-standalone/README.md
+
+# Ignore generated venvs
+/.venvs/
